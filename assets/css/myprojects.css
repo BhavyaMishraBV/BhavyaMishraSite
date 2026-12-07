@@ -794,3 +794,17 @@
     display: none;
   }
 }
+.mp-story.mp-reveal-pending {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.mp-story.mp-revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity .65s ease,
+    transform .65s ease,
+    border-color .3s ease,
+    background .3s ease;
+}
