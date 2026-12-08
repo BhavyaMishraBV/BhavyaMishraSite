@@ -49,3 +49,16 @@
 .page-body--image::before{content:"";position:absolute;inset:0 0 auto;height:160px;background:linear-gradient(var(--night),transparent);pointer-events:none}
 .page-body--image>.wrap{position:relative}
 .glass{padding-top:28px}
+/* silver body: pion + thesis */
+[data-theme="pion"] .page-body{--hero:#0a0820;--accent:#5b34b0}
+[data-theme="thesis"] .page-body{--hero:#05131a;--accent:#0b6f66}
+:is([data-theme="pion"],[data-theme="thesis"]) .page-body{
+  --ink:#10162b;--muted:#3a4260;--line:rgba(16,22,43,.2);--night:#d6d9de;
+  position:relative;color:var(--ink);
+  background:linear-gradient(160deg,#d6d9de,#bfc3cb 35%,#dfe1e5 60%,#b4b9c2)!important}
+:is([data-theme="pion"],[data-theme="thesis"]) .page-body::before{content:"";position:absolute;inset:0 0 auto;height:90px;background:linear-gradient(var(--hero),transparent);pointer-events:none}
+:is([data-theme="pion"],[data-theme="thesis"]) .page-body>.wrap{position:relative;padding-top:110px}
+.page-body .glass{background:rgba(255,255,255,.6)}
+:is([data-theme="pion"],[data-theme="thesis"]) .page-body :is(.steps p,.timeline p){color:var(--muted)}
+:is([data-theme="pion"],[data-theme="thesis"]) .page-body :is(.callout,.funfact,.bar-track){background:rgba(255,255,255,.55)}
+:is([data-theme="pion"],[data-theme="thesis"]) .page-body .bar-val{background:#fff;color:var(--ink);text-shadow:none;padding:0 6px;border-radius:3px;line-height:1.5}
