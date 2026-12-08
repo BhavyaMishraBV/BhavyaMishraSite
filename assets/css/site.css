@@ -275,3 +275,9 @@ table.data tr:last-child td { border-bottom: 1px solid var(--line); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+/* MediChat: silver + navy body */
+body[data-theme="capstone"] .page-body{--ink:#10162b;--muted:#3a4260;--line:rgba(16,22,43,.2);--accent:#1d4fd8;--night:#d6d9de;color:var(--ink);background:linear-gradient(160deg,#d6d9de,#bfc3cb 35%,#dfe1e5 60%,#b4b9c2)}
+body[data-theme="capstone"] .page-body::before{content:"";display:block;height:80px;background:linear-gradient(#070d24,transparent)}
+body[data-theme="capstone"] .page-body :is(.steps p,.timeline p){color:var(--muted)}
+body[data-theme="capstone"] .page-body :is(.callout,.funfact,.bar-track,.glass){background:rgba(255,255,255,.6)}
+body[data-theme="capstone"] .page-body .bar-val{background:#fff;text-shadow:none;padding:0 6px}
