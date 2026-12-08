@@ -34,3 +34,18 @@
 @media (max-width: 900px) {
   [data-theme] .page-body.page-body--image { background-attachment: scroll; }
 }
+/* edge-aligned on wide screens, same gutter as AI projects */
+.wrap{max-width:none;padding-inline:clamp(20px,2.5vw,48px)}
+.figure,.twocol{max-width:1100px}
+.twocol .figure{max-width:none}
+
+/* hero details were hidden under the blur band */
+.hero-blend{height:88px;margin-top:-88px}
+.meta dt{color:#c3cbe0}
+.meta dd{color:#fff}
+
+/* pion: soft edge into the nebula, less empty space in panel */
+.page-body--image{position:relative}
+.page-body--image::before{content:"";position:absolute;inset:0 0 auto;height:160px;background:linear-gradient(var(--night),transparent);pointer-events:none}
+.page-body--image>.wrap{position:relative}
+.glass{padding-top:28px}
