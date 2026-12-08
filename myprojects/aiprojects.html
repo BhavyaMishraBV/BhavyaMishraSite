@@ -3,639 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Projects — Bhavya Mishra</title>
-  <meta name="description" content="Five engineering investigations spanning medical knowledge representation, machine learning, and locally deployed conversational AI.">
-
+  <title>AI Projects — Bhavya Mishra</title>
+  <meta name="description" content="Five projects in medical NLP and conversational AI, from terminology navigation to LoRA fine-tuning.">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/myprojects.css">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 </head>
-
 <body class="mp-page">
 
-  <!-- Navigation -->
-  <header class="mp-nav">
-    <a href="/" class="mp-brand">BM.</a>
+<header class="mp-nav">
+  <a href="/" class="mp-brand">BM.</a>
+  <nav class="mp-nav-links" aria-label="Main navigation">
+    <a href="/myprojects/aiprojects.html" class="active">Projects</a>
+    <a href="/#research">Research</a>
+    <a href="/#experience">Experience</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</header>
 
-    <nav class="mp-nav-links" aria-label="Main navigation">
-      <a href="/myprojects/" class="active">Projects</a>
-      <a href="/#research">Research</a>
-      <a href="/#experience">Experience</a>
-      <a href="/#contact">Contact</a>
-    </nav>
-  </header>
+<main>
+  <section class="mp-hero">
+    <video class="mp-hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+      <source src="/media/projectspage_hero.mp4" type="video/mp4">
+    </video>
+    <div class="mp-hero-overlay"></div>
+    <div class="mp-hero-content">
+      <span class="mp-eyebrow">SELECTED AI PROJECTS</span>
+      <h1>Beyond the model.<br><em>Into the system.</em></h1>
+      <p>Five projects in medical NLP and conversational AI, from rule-based terminology navigation to LoRA fine-tuning.</p>
+      <a href="#portfolio" class="mp-hero-link">Explore the projects <span>↓</span></a>
+    </div>
+    <div class="mp-hero-index">01 — 05 / AI PORTFOLIO</div>
+  </section>
 
-  <main>
-
-    <!-- Hero -->
-    <section class="mp-hero">
-
-      <video
-        class="mp-hero-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="metadata"
-        aria-hidden="true">
-        <source src="/media/projectspage_hero.mp4" type="video/mp4">
-      </video>
-
-      <div class="mp-hero-overlay"></div>
-
-      <div class="mp-hero-content">
-        <span class="mp-eyebrow">SELECTED ENGINEERING INVESTIGATIONS</span>
-
-        <h1>
-          Beyond the model.<br>
-          <em>Into the system.</em>
-        </h1>
-
-        <p>
-          Five investigations into how knowledge is represented,
-          how machine learning models are evaluated, and how
-          intelligent systems are engineered into practical applications.
-        </p>
-
-        <a href="#portfolio" class="mp-hero-link">
-          Explore the projects <span>↓</span>
-        </a>
+  <section class="mp-chapter mp-container" id="portfolio">
+    <div class="mp-chapter-heading">
+      <div>
+        <span class="mp-eyebrow">CHAPTER I / MEDICAL NLP</span>
+        <h2>Learning to model <em>knowledge.</em></h2>
       </div>
+      <span class="mp-chapter-number">01—03</span>
+    </div>
+    <p class="mp-chapter-description">Three semesters of work, each project starting from the question the last one raised.</p>
 
-      <div class="mp-hero-index">01 — 05 / ENGINEERING PORTFOLIO</div>
-
-    </section>
-
-
-    <!-- Introduction -->
-    <section class="mp-intro mp-container" id="portfolio">
-
-      <div class="mp-section-label">THE ENGINEERING PORTFOLIO</div>
-
-      <div class="mp-intro-grid">
-        <h2>
-          From structured knowledge<br>
-          to <em>intelligent systems.</em>
-        </h2>
-
-        <div class="mp-intro-copy">
-          <p>
-            These projects document five engineering investigations
-            spanning computational linguistics, medical knowledge
-            representation, machine learning, and conversational AI.
-          </p>
-
-          <p>
-            Each began with a technical question: how can information
-            be represented, how can competing approaches be evaluated,
-            and what does it take to turn a model into a dependable system?
-          </p>
-
-          <p>
-            Together, they reflect an engineering approach grounded in
-            experimentation, measurable outcomes, and deliberate system design.
-          </p>
+    <article class="mp-story">
+      <div class="mp-story-meta"><span>01</span><span>FALL 2022</span><span>JAVA</span></div>
+      <div class="mp-story-body">
+        <div class="mp-story-heading">
+          <h3>SNOMED CT Navigator</h3>
+          <p class="mp-story-subtitle">Navigating medical knowledge by hand.</p>
+        </div>
+        <div class="mp-story-content">
+          <div class="mp-story-section">
+            <p>Built a Java command-line explorer for the SNOMED CT medical terminology.</p>
+            <p>Traversed each concept's parents, children, and lateral relationships.</p>
+            <p>A browser to establish meaningful meadical information from 3M+ datapoints </p>
+          </div>
+          <div class="mp-tags"><span>Java</span><span>SNOMED CT</span><span>Hierarchy traversal</span></div>
         </div>
       </div>
+      <div class="mp-story-footer"><a href="https://github.com/BhavyaMishraBV/Doc2Vec_Modelling/tree/main/01_snomed_navigator_java" target="_blank" rel="noopener noreferrer">View code ↗</a></div>
+    </article>
 
-      <div class="mp-count-line">
-        <span>05 PROJECTS</span>
-        <span>02 ENGINEERING DOMAINS</span>
-        <span>01 CONTINUOUS INVESTIGATION</span>
+    <article class="mp-story">
+      <div class="mp-story-meta"><span>02</span><span>SPRING 2023</span><span>PYTHON / GENSIM</span></div>
+      <div class="mp-story-body">
+        <div class="mp-story-heading">
+          <h3>Lexical Similarity vs. Doc2Vec</h3>
+          <p class="mp-story-subtitle">From word matching to learned meaning.</p>
+        </div>
+        <div class="mp-story-content">
+          <div class="mp-story-section">
+            <p>Designed a rule-based lexical matcher, then trained a Doc2Vec model on SNOMED CT descriptions (50-dimensional vectors, 100 epochs).</p>
+            <p>Automated PubMed abstract retrieval through NCBI Entrez and retrained the model on that literature.</p>
+          </div>
+          <div class="mp-tags"><span>Doc2Vec</span><span>Gensim</span><span>NCBI Entrez</span><span>Cosine similarity</span></div>
+        </div>
       </div>
+      <div class="mp-story-footer"><a href="https://github.com/BhavyaMishraBV/Doc2Vec_Modelling/tree/main/02_similarity_lexical_vs_doc2vec" target="_blank" rel="noopener noreferrer">View code ↗</a></div>
+    </article>
 
-    </section>
-
-
-    <!-- Chapter I -->
-    <section class="mp-chapter mp-container">
-
-      <div class="mp-chapter-heading">
-        <div>
-          <span class="mp-eyebrow">CHAPTER I / KNOWLEDGE & MACHINE LEARNING</span>
-          <h2>Learning to model <em>knowledge.</em></h2>
+    <article class="mp-story">
+      <div class="mp-story-meta"><span>03</span><span>FALL 2023</span><span>PYTHON / NEURAL NETWORKS</span></div>
+      <div class="mp-story-body">
+        <div class="mp-story-heading">
+          <h3>Heart Disease Comorbidity Scoring</h3>
+          <p class="mp-story-subtitle">How closely are two heart diseases related?</p>
         </div>
-
-        <span class="mp-chapter-number">01—03</span>
+        <div class="mp-story-content">
+          <div class="mp-story-section">
+            <p>Fine-tuned Doc2Vec on heart-disease terminology and PubMed abstracts.</p>
+            <p>Benchmarked spatial cosine, rescaled cosine, and Pearson correlation against a hand-built parent-child ground truth. Spatial cosine performed best.</p>
+          </div>
+          <div class="mp-model-grid">
+            <div><span class="mp-label">FIRST-ORDER MATCH</span><strong>81%</strong><span>Precision on flagged parent-child pairs</span></div>
+            <div><span class="mp-label">TOP-3 PARENT</span><strong>67%</strong><span>True parent ranked in top 3, given 3 children</span></div>
+            <div><span class="mp-label">PAIRS</span><strong>4,950</strong><span>From 100 heart diseases</span></div>
+          </div>
+          <div class="mp-tags"><span>Fine-tuning</span><span>Pairwise evaluation</span><span>Pearson correlation</span></div>
+          <div class="mp-story-conclusion"><p>Exploratory course research, not clinical validation.</p></div>
+        </div>
       </div>
+      <div class="mp-story-footer"><a href="https://github.com/BhavyaMishraBV/Doc2Vec_Modelling/tree/main/03_heart_comorbidity_nn" target="_blank" rel="noopener noreferrer">View code ↗</a></div>
+    </article>
+  </section>
 
-      <p class="mp-chapter-description">
-        Starting with structured medical terminology, these investigations
-        move from explicit relationships to learned semantic representations
-        and measurable applications of machine learning.
-      </p>
+  <section class="mp-transition">
+    <div class="mp-container mp-transition-inner">
+      <span class="mp-eyebrow">CHAPTER II / CONVERSATIONAL AI</span>
+      <h2>From understanding models<br>to <em>building systems.</em></h2>
+      <p>Two versions of a local FAQ chatbot: first rules with a generative fallback, then trained and evaluated models.</p>
+    </div>
+  </section>
 
-
-      <!-- Story 01 -->
-      <article class="mp-story">
-
-        <div class="mp-story-meta">
-          <span>01</span>
-          <span>STRUCTURED KNOWLEDGE</span>
-          <span>JAVA</span>
+  <section class="mp-chapter mp-container">
+    <article class="mp-story">
+      <div class="mp-story-meta"><span>04</span><span>VERSION ONE</span><span>PYTHON / GPT-2</span></div>
+      <div class="mp-story-body">
+        <div class="mp-story-heading">
+          <h3>Rule-Based GPT-2 Chatbot</h3>
+          <p class="mp-story-subtitle">Where the chatbot story began.</p>
         </div>
-
-        <div class="mp-story-body">
-
-          <div class="mp-story-heading">
-            <h3>SNOMED CT Navigator</h3>
-            <p class="mp-story-subtitle">
-              Exploring the architecture of medical knowledge.
-            </p>
+        <div class="mp-story-content">
+          <div class="mp-story-section">
+            <p>It started with rules. I used NLTK to tokenize and lemmatize questions, then matched them against hand-written rules and a canned FAQ.</p>
+            <p>Rules only go so far, so GPT-2 took over whenever nothing matched. That gap between predictable answers and open-ended ones led to the trained pipeline below.</p>
           </div>
-
-          <div class="mp-story-content">
-            <div class="mp-story-section">
-              <span class="mp-label">THE QUESTION</span>
-              <p>
-                How do you navigate a complex medical terminology system
-                where individual concepts are connected through
-                hierarchical and lateral relationships?
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE APPROACH</span>
-              <p>
-                Developed a Java command-line application to explore
-                SNOMED CT concepts, traversing parent-child hierarchies,
-                lateral relationships, and grouped attributes.
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">ENGINEERING FOCUS</span>
-              <div class="mp-tags">
-                <span>Concept traversal</span>
-                <span>Relationship extraction</span>
-                <span>Hierarchy modeling</span>
-                <span>Java</span>
-              </div>
-            </div>
-
-            <div class="mp-story-conclusion">
-              <span class="mp-label">WHAT THIS ESTABLISHED</span>
-              <p>
-                A computational foundation for navigating structured
-                knowledge—and the starting point for investigating
-                whether relationships could be learned rather than
-                exclusively predefined.
-              </p>
-            </div>
-          </div>
-
+          <div class="mp-tags"><span>NLTK</span><span>GPT-2</span><span>Hybrid architecture</span></div>
         </div>
-
-        <div class="mp-story-footer">
-          <span>FROM EXPLICIT RELATIONSHIPS</span>
-          <a href="https://github.com/BhavyaMishraBV/Doc2Vec_Modelling"
-             target="_blank" rel="noopener noreferrer">
-            View repository ↗
-          </a>
-        </div>
-
-      </article>
-
-
-      <!-- Story 02 -->
-      <article class="mp-story">
-
-        <div class="mp-story-meta">
-          <span>02</span>
-          <span>REPRESENTATION LEARNING</span>
-          <span>PYTHON / GENSIM</span>
-        </div>
-
-        <div class="mp-story-body">
-
-          <div class="mp-story-heading">
-            <h3>Lexical Similarity vs. Doc2Vec</h3>
-            <p class="mp-story-subtitle">
-              Moving beyond word matching toward learned representations.
-            </p>
-          </div>
-
-          <div class="mp-story-content">
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE QUESTION</span>
-              <p>
-                Can a machine learn meaningful relationships between
-                medical concepts from their language and context,
-                rather than depending entirely on predefined rules?
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE APPROACH</span>
-              <p>
-                Developed two approaches to medical concept similarity:
-                a lexical similarity engine and a distributed representation
-                model using Doc2Vec.
-              </p>
-              <p>
-                Extended the modeling pipeline with PubMed abstracts
-                retrieved through NCBI Entrez, introducing medical
-                literature as additional training context.
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">ENGINEERING FOCUS</span>
-              <div class="mp-tags">
-                <span>Doc2Vec</span>
-                <span>Gensim</span>
-                <span>50-dimensional embeddings</span>
-                <span>PubMed / NCBI Entrez</span>
-                <span>Cosine similarity</span>
-              </div>
-            </div>
-
-            <div class="mp-story-conclusion">
-              <span class="mp-label">WHAT THIS ESTABLISHED</span>
-              <p>
-                A transition from deterministic similarity rules
-                to learned semantic representations, opening the
-                possibility of measuring relationships computationally.
-              </p>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="mp-story-footer">
-          <span>FROM RULES TO REPRESENTATIONS</span>
-          <a href="https://github.com/BhavyaMishraBV/Doc2Vec_Modelling"
-             target="_blank" rel="noopener noreferrer">
-            View repository ↗
-          </a>
-        </div>
-
-      </article>
-
-
-      <!-- Story 03 -->
-      <article class="mp-story">
-
-        <div class="mp-story-meta">
-          <span>03</span>
-          <span>APPLIED MACHINE LEARNING</span>
-          <span>PYTHON / NEURAL NETWORKS</span>
-        </div>
-
-        <div class="mp-story-body">
-
-          <div class="mp-story-heading">
-            <h3>Heart Disease Comorbidity Modeling</h3>
-            <p class="mp-story-subtitle">
-              Evaluating learned representations against measurable relationships.
-            </p>
-          </div>
-
-          <div class="mp-story-content">
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE QUESTION</span>
-              <p>
-                Can domain-specific semantic representations help
-                identify meaningful relationships between heart-disease
-                concepts?
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE APPROACH</span>
-              <p>
-                Fine-tuned Doc2Vec on heart-disease terminology and
-                relevant PubMed literature. Compared disease-pair
-                relationships using spatial cosine similarity,
-                rescaled cosine similarity, and Pearson correlation.
-              </p>
-              <p>
-                Constructed a ground-truth set of 100 diseases,
-                representing 4,950 unique disease pairs, to evaluate
-                the resulting similarity scores.
-              </p>
-            </div>
-
-            <div class="mp-story-metric">
-              <span class="mp-label">RESEARCH RESULT</span>
-              <strong>81%</strong>
-              <p>
-                Precision using spatial cosine similarity against
-                the constructed parent-child relationship ground truth.
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">ENGINEERING FOCUS</span>
-              <div class="mp-tags">
-                <span>Domain-specific fine-tuning</span>
-                <span>Pairwise evaluation</span>
-                <span>Cosine similarity</span>
-                <span>Pearson correlation</span>
-                <span>Precision analysis</span>
-              </div>
-            </div>
-
-            <div class="mp-story-conclusion">
-              <span class="mp-label">WHAT THIS ESTABLISHED</span>
-              <p>
-                The ability to move from model development to
-                quantitative evaluation—comparing alternative
-                approaches against a defined research objective.
-                This was exploratory research, not clinical validation.
-              </p>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="mp-story-footer">
-          <span>FROM REPRESENTATIONS TO EVALUATION</span>
-          <a href="https://github.com/BhavyaMishraBV/Doc2Vec_Modelling"
-             target="_blank" rel="noopener noreferrer">
-            View repository ↗
-          </a>
-        </div>
-
-      </article>
-
-    </section>
-
-
-    <!-- Chapter transition -->
-    <section class="mp-transition">
-
-      <div class="mp-container mp-transition-inner">
-
-        <span class="mp-eyebrow">CHAPTER II / APPLIED AI ENGINEERING</span>
-
-        <h2>
-          From understanding models<br>
-          to <em>building systems.</em>
-        </h2>
-
-        <p>
-          Researching machine learning introduced questions about
-          representation and evaluation. The next challenge was
-          architectural: how do you turn pretrained language models
-          into useful, controllable, locally operated applications?
-        </p>
-
       </div>
+      <div class="mp-story-footer"><a href="https://github.com/BhavyaMishraBV/Local_FAQ_Chatbot/tree/main/01_rule_based_gpt2" target="_blank" rel="noopener noreferrer">View code ↗</a></div>
+    </article>
 
-    </section>
-
-
-    <!-- Chapter II -->
-    <section class="mp-chapter mp-container">
-
-      <div class="mp-chapter-heading">
-        <div>
-          <span class="mp-eyebrow">CHAPTER II / CONVERSATIONAL AI</span>
-          <h2>Engineering <em>intelligent applications.</em></h2>
+    <article class="mp-story mp-story-featured">
+      <div class="mp-story-meta"><span>05</span><span>VERSION TWO</span><span>TRANSFORMERS / PEFT</span></div>
+      <div class="mp-story-body">
+        <div class="mp-story-heading">
+          <span class="mp-featured-label">END-TO-END LOCAL LLM PIPELINE</span>
+          <h3>Custom FAQ Chatbot</h3>
+          <p class="mp-story-subtitle">Choosing the right small model for limited data.</p>
         </div>
-
-        <span class="mp-chapter-number">04—05</span>
+        <div class="mp-story-content">
+          <div class="mp-story-section">
+            <span class="mp-label">PASS 1 / MODEL SELECTION</span>
+            <p>Trained DistilGPT-2, TinyLlama (1.1B), and FLAN-T5-small on the same FAQ data. Scored held-out answers with fuzzy matching, then compared mean, median, IQR, and range.</p>
+            <p><em>Selected: FLAN-T5-small</em> (about 80M parameters), a judgment call based on those metrics and resource cost.</p>
+          </div>
+          <div class="mp-story-section">
+            <span class="mp-label">PASS 2 / FINE-TUNING STRATEGY</span>
+            <p>Compared full fine-tuning with LoRA (rank 8, query and value layers) on matched data, epochs, and batch size, to limit overfitting on a small dataset.</p>
+            <p><em>Selected: LoRA</em>, ahead on every reported metric.</p>
+          </div>
+          <div class="mp-story-metric">
+            <span class="mp-label">LoRA VS. FULL FINE-TUNING</span>
+            <strong>~47%</strong>
+            <p>Higher mean fuzzy score on the held-out test set.</p>
+          </div>
+          <div class="mp-story-section">
+            <span class="mp-label">PASS 3 / DEPLOYMENT DESIGN</span>
+            <p>Layered fuzzy-matched FAQ answers first, with the LoRA model as fallback, in a terminal chatbot that runs offline on CPU.</p>
+          </div>
+          <div class="mp-tags"><span>Hugging Face</span><span>PEFT / LoRA</span><span>FLAN-T5</span><span>TinyLlama</span><span>DistilGPT-2</span><span>RapidFuzz</span></div>
+          <div class="mp-story-conclusion"><p>Further evolution metrics and the exact strategy are not shared, as they are part of a work in progress.</p></div>
+        </div>
       </div>
+      <div class="mp-story-footer"><a href="https://github.com/BhavyaMishraBV/Local_FAQ_Chatbot/tree/main/02_custom_faq_chatbot" target="_blank" rel="noopener noreferrer">View code ↗</a></div>
+    </article>
+  </section>
 
-      <p class="mp-chapter-description">
-        Two iterations of a local FAQ chatbot, progressing from
-        hybrid rule-based and generative responses to custom model
-        training, comparative evaluation, and parameter-efficient fine-tuning.
-      </p>
+  <section class="mp-closing mp-container">
+    <span class="mp-eyebrow">MORE WORK</span>
+    <h2>Research and<br><em>capstone.</em></h2>
+    <div class="mp-closing-links">
+      <a href="https://github.com/BhavyaMishraBV/Honors_Thesis_2025" target="_blank" rel="noopener noreferrer">Honors thesis ↗</a>
+      <a href="https://github.com/BhavyaMishraBV/Pion_research" target="_blank" rel="noopener noreferrer">Pion research ↗</a>
+      <a href="https://github.com/BhavyaMishraBV/MediChat_Capstone-2025" target="_blank" rel="noopener noreferrer">MediChat capstone ↗</a>
+      <a href="/#contact">Get in touch ↗</a>
+    </div>
+  </section>
+</main>
 
-
-      <!-- Story 04 -->
-      <article class="mp-story">
-
-        <div class="mp-story-meta">
-          <span>04</span>
-          <span>CONVERSATIONAL AI</span>
-          <span>PYTHON / GPT-2</span>
-        </div>
-
-        <div class="mp-story-body">
-
-          <div class="mp-story-heading">
-            <h3>Rule-Based GPT-2 Chatbot</h3>
-            <p class="mp-story-subtitle">
-              Combining deterministic logic with generative responses.
-            </p>
-          </div>
-
-          <div class="mp-story-content">
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE QUESTION</span>
-              <p>
-                How can a conversational application deliver reliable
-                answers to known questions while retaining the flexibility
-                to respond to unfamiliar queries?
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE APPROACH</span>
-              <p>
-                Built a hybrid chatbot architecture combining
-                NLTK-based rule matching for predefined FAQ responses
-                with GPT-2 as a generative fallback.
-              </p>
-              <p>
-                The architecture separates predictable question-answer
-                handling from open-ended generative behavior.
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">ENGINEERING FOCUS</span>
-              <div class="mp-tags">
-                <span>NLTK</span>
-                <span>GPT-2</span>
-                <span>Rule-based NLP</span>
-                <span>Hybrid architecture</span>
-                <span>Local inference</span>
-              </div>
-            </div>
-
-            <div class="mp-story-conclusion">
-              <span class="mp-label">WHAT THIS ESTABLISHED</span>
-              <p>
-                A practical understanding of how deterministic
-                application logic and generative models can
-                complement one another within a single system.
-              </p>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="mp-story-footer">
-          <span>FROM MODEL INTEGRATION</span>
-          <a href="https://github.com/BhavyaMishraBV/Local_FAQ_Chatbot"
-             target="_blank" rel="noopener noreferrer">
-            View repository ↗
-          </a>
-        </div>
-
-      </article>
-
-
-      <!-- Story 05 -->
-      <article class="mp-story mp-story-featured">
-
-        <div class="mp-story-meta">
-          <span>05</span>
-          <span>END-TO-END AI ENGINEERING</span>
-          <span>PYTHON / TRANSFORMERS / LoRA</span>
-        </div>
-
-        <div class="mp-story-body">
-
-          <div class="mp-story-heading">
-            <span class="mp-featured-label">THE MOST COMPLETE SYSTEM IN THIS SERIES</span>
-            <h3>Custom FAQ Chatbot</h3>
-            <p class="mp-story-subtitle">
-              Training, evaluating, fine-tuning, and deploying
-              language models for domain-specific applications.
-            </p>
-          </div>
-
-          <div class="mp-story-content">
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE QUESTION</span>
-              <p>
-                Can an organization build a locally operated
-                conversational AI system around its own knowledge,
-                while retaining control over model selection,
-                training, evaluation, and inference?
-              </p>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">THE APPROACH</span>
-              <p>
-                Developed a complete FAQ model-training and
-                evaluation workflow, comparing DistilGPT-2,
-                TinyLlama, and FLAN-T5 on a common dataset.
-              </p>
-              <p>
-                Implemented held-out answer generation, fuzzy-matching
-                evaluation, and statistical analysis to compare
-                model behavior. Subsequently investigated full
-                fine-tuning against parameter-efficient LoRA training.
-              </p>
-              <p>
-                Integrated the selected fine-tuned model into a
-                hybrid inference architecture, prioritizing exact
-                FAQ matching before generative fallback.
-              </p>
-            </div>
-
-            <div class="mp-model-grid">
-              <div>
-                <span class="mp-label">MODEL COMPARISON</span>
-                <strong>03</strong>
-                <span>Open-weight models</span>
-              </div>
-              <div>
-                <span class="mp-label">FINE-TUNING</span>
-                <strong>02</strong>
-                <span>Full FT vs. LoRA</span>
-              </div>
-              <div>
-                <span class="mp-label">DEPLOYMENT</span>
-                <strong>01</strong>
-                <span>Local chatbot pipeline</span>
-              </div>
-            </div>
-
-            <div class="mp-story-section">
-              <span class="mp-label">ENGINEERING FOCUS</span>
-              <div class="mp-tags">
-                <span>Hugging Face Transformers</span>
-                <span>DistilGPT-2</span>
-                <span>TinyLlama</span>
-                <span>FLAN-T5</span>
-                <span>LoRA</span>
-                <span>Model evaluation</span>
-                <span>Statistical analysis</span>
-                <span>Local inference</span>
-              </div>
-            </div>
-
-            <div class="mp-story-conclusion">
-              <span class="mp-label">WHAT THIS ESTABLISHED</span>
-              <p>
-                The transition from integrating pretrained models
-                to engineering their complete application lifecycle:
-                data preparation, comparative training, evaluation,
-                optimization, fine-tuning, and deployment.
-              </p>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="mp-story-footer">
-          <span>FROM MODEL INTEGRATION TO SYSTEM ENGINEERING</span>
-          <a href="https://github.com/BhavyaMishraBV/Local_FAQ_Chatbot"
-             target="_blank" rel="noopener noreferrer">
-            View repository ↗
-          </a>
-        </div>
-
-      </article>
-
-    </section>
-
-
-    <!-- Closing -->
-    <section class="mp-closing mp-container">
-
-      <span class="mp-eyebrow">THE ENGINEERING APPROACH</span>
-
-      <h2>
-        Understand the problem.<br>
-        Build the model.<br>
-        <em>Engineer the system.</em>
-      </h2>
-
-      <p>
-        These investigations represent different applications
-        of the same underlying approach: computational thinking,
-        experimentation, quantitative evaluation, and deliberate
-        engineering decisions.
-      </p>
-
-      <div class="mp-closing-links">
-        <a href="https://github.com/BhavyaMishraBV"
-           target="_blank" rel="noopener noreferrer">
-          Explore GitHub ↗
-        </a>
-        <a href="/#research">Research & publications ↗</a>
-        <a href="/#contact">Get in touch ↗</a>
-      </div>
-
-    </section>
-
-  </main>
-
-
-  <footer class="mp-footer">
-    <span>BHAVYA MISHRA</span>
-    <span>ENGINEERING / RESEARCH / APPLIED AI</span>
-    <a href="/">BACK TO HOME ↑</a>
-  </footer>
-
-  <script src="/assets/js/myprojects.js"></script>
-
+<footer class="mp-footer">
+  <span>BHAVYA MISHRA</span>
+  <a href="/">BACK TO HOME ↑</a>
+</footer>
+<script src="/assets/js/myprojects.js"></script>
 </body>
 </html>
