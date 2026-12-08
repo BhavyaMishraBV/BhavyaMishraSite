@@ -49,16 +49,19 @@
 .page-body--image::before{content:"";position:absolute;inset:0 0 auto;height:160px;background:linear-gradient(var(--night),transparent);pointer-events:none}
 .page-body--image>.wrap{position:relative}
 .glass{padding-top:28px}
-/* silver body: pion + thesis */
-[data-theme="pion"] .page-body{--hero:#0a0820;--accent:#5b34b0}
-[data-theme="thesis"] .page-body{--hero:#05131a;--accent:#0b6f66}
-:is([data-theme="pion"],[data-theme="thesis"]) .page-body{
-  --ink:#10162b;--muted:#3a4260;--line:rgba(16,22,43,.2);--night:#d6d9de;
-  position:relative;color:var(--ink);
-  background:linear-gradient(160deg,#d6d9de,#bfc3cb 35%,#dfe1e5 60%,#b4b9c2)!important}
-:is([data-theme="pion"],[data-theme="thesis"]) .page-body::before{content:"";position:absolute;inset:0 0 auto;height:90px;background:linear-gradient(var(--hero),transparent);pointer-events:none}
-:is([data-theme="pion"],[data-theme="thesis"]) .page-body>.wrap{position:relative;padding-top:110px}
-.page-body .glass{background:rgba(255,255,255,.6)}
-:is([data-theme="pion"],[data-theme="thesis"]) .page-body :is(.steps p,.timeline p){color:var(--muted)}
-:is([data-theme="pion"],[data-theme="thesis"]) .page-body :is(.callout,.funfact,.bar-track){background:rgba(255,255,255,.55)}
-:is([data-theme="pion"],[data-theme="thesis"]) .page-body .bar-val{background:#fff;color:var(--ink);text-shadow:none;padding:0 6px;border-radius:3px;line-height:1.5}
+/* warm dark bodies */
+body[data-theme="thesis"]{--night:#12100d;--night-2:#1a1611;--ink:#f1e8d3;--muted:#c4b89d;--accent:#d3a85c;--accent-ink:#1c1406;--line:rgba(211,168,92,.28);--card:#1c1813;--glass:rgba(18,16,13,.85)}
+body[data-theme="pion"]{--night:#140d1f;--night-2:#1d1229;--ink:#f5eee6;--muted:#c8b9cc;--accent:#dba5a0;--accent-ink:#2a1218;--line:rgba(219,165,160,.28);--card:#21162f;--glass:rgba(20,13,31,.85)}
+body:is([data-theme="thesis"],[data-theme="pion"]) .page-body{background:linear-gradient(var(--night),var(--night-2))!important}
+body:is([data-theme="thesis"],[data-theme="pion"]) :is(.steps p,.timeline p){color:var(--muted)}
+
+/* full-width cards: heading left, content right */
+body:is([data-theme="thesis"],[data-theme="pion"]) .glass{background:none;border:0;padding:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+body:is([data-theme="thesis"],[data-theme="pion"]) .story{gap:20px}
+body:is([data-theme="thesis"],[data-theme="pion"]) .story>section{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:40px;align-content:start;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
+.story>section>*{grid-column:2;min-width:0}
+.story>section>h2{grid-column:1;grid-row:1/span 30;font-size:1.8rem}
+.story>section:has(>.lead)>*{grid-column:1/-1}
+.story p,.story .steps li,.story .callout,.story .linklist{max-width:90ch}
+.story .bar-val{background:var(--night);padding:0 6px;border-radius:3px;line-height:1.5;text-shadow:none}
+@media (max-width:900px){body:is([data-theme="thesis"],[data-theme="pion"]) .story>section{grid-template-columns:minmax(0,1fr);padding:20px}.story>section>*,.story>section>h2{grid-column:1;grid-row:auto}}
