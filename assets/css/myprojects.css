@@ -83,3 +83,10 @@
 .mp-footer{color:#c5cbda}
 #portfolio{position:relative;padding-top:90px}
 #portfolio::before{content:"";position:absolute;top:0;left:50%;width:100vw;height:80px;transform:translateX(-50%);background:linear-gradient(#0b0d1a,transparent);pointer-events:none}
+/* edge-aligned layout */
+.mp-page{--gutter:clamp(20px,2.5vw,48px)}
+.mp-container,.mp-hero-content{width:auto;max-width:none;margin-inline:var(--gutter)}
+.mp-nav,.mp-footer{padding-inline:var(--gutter)}
+.mp-jump{justify-content:flex-start;padding-inline:var(--gutter)}
+.mp-story-body{grid-template-columns:minmax(0,320px) minmax(0,900px)}
+@media (max-width:760px){.mp-story-body{grid-template-columns:1fr}}
