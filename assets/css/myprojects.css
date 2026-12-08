@@ -70,3 +70,17 @@
 .mp-story.mp-reveal-pending{opacity:0;transform:translateY(18px)}
 .mp-story.mp-revealed{opacity:1;transform:none;transition:opacity .6s,transform .6s}
 .mp-story.mp-revealed:hover{transform:translateY(-2px)}
+/* warmer video, calmer ivory body */
+.mp-hero-video{filter:hue-rotate(10deg) saturate(.85) brightness(1.1)}
+.mp-page{background:linear-gradient(180deg,#f3ecdc,#ebdfc2 50%,#f3ecdc);font-size:1.12rem}
+
+/* soft blend from hero into body */
+.mp-hero-overlay{background:linear-gradient(to top,#171008 0,rgba(11,9,6,.55) 35%,transparent 75%)}
+.mp-jump{background:#171008}
+main>.mp-jump+.mp-chapter{position:relative}
+main>.mp-jump+.mp-chapter::before{content:"";position:absolute;top:0;left:50%;width:100vw;height:110px;transform:translateX(-50%);background:linear-gradient(#171008,rgba(23,16,8,0));pointer-events:none}
+#portfolio{padding-top:110px}
+
+/* use the screen width */
+.mp-container,.mp-hero-content{width:min(1200px,100% - 40px)}
+.mp-nav,.mp-footer{padding-inline:max(20px,(100% - 1200px)/2)}
